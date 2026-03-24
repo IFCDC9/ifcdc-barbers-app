@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">IFCDC Barbers</string>
+    <string name="title_activity_main">IFCDC Barbers</string>
+    <string name="package_name">com.ifcdc.barbers</string>
+    <string name="custom_url_scheme">com.ifcdc.barbers</string>
+</resources>

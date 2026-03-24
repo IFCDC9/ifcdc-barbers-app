@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expo QR Code</title>
+  <style>
+    body { font-family: system-ui; text-align: center; padding: 40px; }
+    img { width: 300px; height: 300px; display: block; margin: 20px auto; }
+    .url { font-size: 14px; word-break: break-all; margin-top: 20px; color: #666; }
+    p { margin: 10px 0; }
+  </style>
+</head>
+<body>
+  <h1>Scan with Expo Go</h1>
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=exp://192.168.1.136:8083" alt="Expo QR">
+  <p>Or enter this URL manually in Expo Go:</p>
+  <p class="url"><strong>exp://192.168.1.136:8083</strong></p>
+  <p><small>Phone & computer must be on same Wi-Fi</small></p>
+</body>
+</html>
