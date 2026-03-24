@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="index, follow" />
+  <title>Imperial Foundation CDC | Community Development Nonprofit</title>
+  <meta name="description" content="Imperial Foundation CDC (IFCDC) is a 501(c)(3) nonprofit dedicated to community development, mentorship, economic empowerment, and creative programs." />
+  <meta name="keywords" content="IFCDC, Imperial Foundation CDC, nonprofit organization, community development, youth mentorship, economic empowerment" />
+  <meta name="author" content="Imperial Foundation CDC" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta property="og:title" content="Imperial Foundation CDC (IFCDC)" />
+  <meta property="og:description" content="A registered 501(c)(3) nonprofit advancing community development, mentorship, and economic opportunity." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://imperialfoundationcdc.org" />
+  <meta property="og:image" content="https://imperialfoundationcdc.org/assets/ifcdc-logo.png" />
+  <link rel="stylesheet" href="/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NonprofitOrganization",
+    "name": "Imperial Foundation CDC",
+    "alternateName": "IFCDC",
+    "url": "https://imperialfoundationcdc.org",
+    "logo": "https://imperialfoundationcdc.org/assets/ifcdc-logo.png",
+    "email": "service@ifcdc.org"
+  }
+  </script>
+</head>
+<body class="ifcdc-body">
+  <header class="ifcdc-brand-header">
+    <div class="ifcdc-brand-inner">
+      <img src="/ifcdc-logo.png" alt="IFCDC Logo" class="ifcdc-logo" />
+      <div class="ifcdc-brand-text">
+        <div class="ifcdc-brand-name">Imperial Foundation Community Development Center</div>
+        <div class="ifcdc-brand-tagline">IFCDC • Community • Development • Empowerment</div>
+      </div>
+    </div>
+  </header>
+  <nav class="ifcdc-header">
+    <div class="ifcdc-header-inner">
+      <div class="ifcdc-nav">
+        <a href="/" class="active">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/programs.html">Programs</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/login.html">Login</a>
+        <a href="/register.html">Register</a>
+      </div>
+      <div class="admin-only" style="display:none;">
+        <a href="/admin/dashboard.html" class="btn btn-login">Admin</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="ifcdc-main">
+    <!-- HERO -->
+    <section class="ifcdc-hero">
+      <div class="ifcdc-hero-content">
+        <h1>Imperial Foundation Community Development Center</h1>
+        <p>
+          Empowering our community through comprehensive programs in mental health, 
+          youth development, workforce readiness, and neighborhood revitalization.
+        </p>
+        <div class="ifcdc-hero-actions">
+          <a href="/mental-health" class="ifcdc-btn ifcdc-btn-primary">Mental Health Services</a>
+          <a href="#services" class="ifcdc-btn ifcdc-btn-outline">Our Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES OVERVIEW -->
+    <section id="services" class="ifcdc-section">
+      <h2>Our Services</h2>
+      <div class="ifcdc-grid">
+        <article class="ifcdc-card">
+          <h3>Mental Health & Wellness</h3>
+          <p>
+            Full-spectrum behavioral health support for all ages – from children to seniors.
+            Counseling, crisis support, and community healing programs.
+          </p>
+          <a href="/mental-health" class="ifcdc-btn ifcdc-btn-outline">Learn More</a>
+        </article>
+
+        <article class="ifcdc-card">
+          <h3><a href="/book-barbershop" style="color: inherit; text-decoration: none;">IFCDC Barbershop</a></h3>
+          <p>
+            More than haircuts – a safe space for mentorship, community connection, 
+            and youth engagement in the heart of Asbury Park.
+          </p>
+          <a href="/book-barbershop" class="ifcdc-btn ifcdc-btn-outline">Book Online</a>
+        </article>
+
+        <article class="ifcdc-card">
+          <h3>IFCDC Radio</h3>
+          <p>
+            Community voices, local stories, and programming that reflects and uplifts 
+            our neighborhood. Tune in for shows, shoutouts, and more.
+          </p>
+          <a href="tel:+18587588791" class="ifcdc-btn ifcdc-btn-outline">Request a Shoutout</a>
+        </article>
+
+        <article class="ifcdc-card">
+          <h3>Youth Programs</h3>
+          <p>
+            After-school support, mentorship, scholarships, and gang prevention programs 
+            designed to help young people thrive.
+          </p>
+          <a href="/programs" class="ifcdc-btn ifcdc-btn-outline">View Programs</a>
+        </article>
+
+        <article class="ifcdc-card">
+          <h3>Workforce Development</h3>
+          <p>
+            Job readiness training, resume support, and connections to employment 
+            opportunities for adults seeking stability.
+          </p>
+          <a href="/programs" class="ifcdc-btn ifcdc-btn-outline">View Programs</a>
+        </article>
+
+        <article class="ifcdc-card">
+          <h3>Transitional Housing</h3>
+          <p>
+            Support for individuals and families navigating housing instability, 
+            with wraparound services for long-term success.
+          </p>
+          <a href="/programs" class="ifcdc-btn ifcdc-btn-outline">View Programs</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="ifcdc-section">
+      <h2>About IFCDC</h2>
+      <p>
+        The Imperial Foundation Community Development Center (IFCDC) is a nonprofit organization 
+        dedicated to strengthening the Asbury Park community and surrounding areas. Under the 
+        leadership of <strong>Mr. Fahreal Allah, Owner & Executive Director</strong>, IFCDC 
+        delivers integrated programs that address the full spectrum of community needs.
+      </p>
+      <p>
+        From mental health and wellness to youth development, workforce readiness, and 
+        neighborhood revitalization, IFCDC serves as a central hub for resources, support, 
+        and community connection.
+      </p>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="ifcdc-section ifcdc-cta">
+      <h2>Get In Touch</h2>
+      <p>
+        Ready to connect with IFCDC? Reach out to learn more about our programs or request support.
+      </p>
+      <div class="ifcdc-cta-grid">
+        <div>
+          <h3>Contact Center</h3>
+          <p>
+            <strong>Phone:</strong> (732) 743-5048<br>
+            <strong>Email:</strong> service@ifcdc.org
+          </p>
+          <p>
+            <strong>Address:</strong><br>
+            1215 Springwood Ave Suite 28<br>
+            Asbury Park, NJ 07712
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <p>
+            <strong>Barbershop Line:</strong> (331) 316-8167<br>
+            <strong>Radio Shoutouts:</strong> (858) 758-8791
+          </p>
+          <div class="ifcdc-hero-actions" style="margin-top: 1rem;">
+            <a href="/mental-health" class="ifcdc-btn ifcdc-btn-primary">Mental Health Support</a>
+            <a href="/records-policy" class="ifcdc-btn ifcdc-btn-outline">Records & Privacy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ifcdc-footer">
+    <p>&copy; <span id="year"></span> Imperial Foundation CDC (IFCDC). A registered 501(c)(3) nonprofit organization.</p>
+    <nav class="ifcdc-footer-nav">
+      <a href="/privacy-policy.html">Privacy Policy</a> |
+      <a href="/terms-of-use.html">Terms of Use</a> |
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="/chatbot.js"></script>
+  <script src="/auth.js"></script>
+</body>
+</html>
